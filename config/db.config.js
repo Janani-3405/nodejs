@@ -7,7 +7,7 @@ const connectdb = async ()=> {
         console.log("db connected")
 
     }catch(err){
-        console.log(err,"db error")
+        console.log(err,"db error occur")
     }
 }
 
